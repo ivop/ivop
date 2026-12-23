@@ -29,6 +29,7 @@
 * [siddasm2](https://github.com/ivop/siddasm2) - NSF, SAP and SID file disassembler (NES, Atari and C64) 
 * [sizecoding](https://github.com/ivop/sizecoding) - Sizecoding on retro computers! Atari 8-bit, C64, and more
 * [romdos](https://github.com/ivop/romdos) - Atari 8-bit ROMDOS archeology and new experiments
+* [rc-archive](https://github.com/ivop/rc-archive) - Archive of RastaConverter images for the Atari 8-bit
 
 #### Hardware
 
